@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment</title>
+
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="clean-mode">
+
+    <audio id="hum-audio" loop src="assets/audio/hum.mp3"></audio>
+
+    <div id="intro-overlay">
+        <h1 id="intro-text">WELCOME, CANDIDATE.</h1>
+        <p id="sub-text" style="color:#7f8c8d; margin-bottom:30px;">Please confirm readiness for standard competency evaluation.</p>
+        <button id="btn-begin">I AM READY</button>
+    </div>
+
+    <div class="chamber-ui" style="display:none;">
+        
+        <div class="header-bar">
+            <span id="header-title">STANDARD EVALUATION</span>
+            <span id="timer-box">TIME: <span id="timer">--</span></span>
+        </div>
+
+        <div id="lore-console">
+            </div>
+
+        <div id="modules-container">
+            
+            <div id="mod-hydraulics" class="module locked">
+                <h3>INPUT_2*350PSI_01</h3>
+                <p>Monitor value variance.</p>
+                <div class="puzzle-box">
+                    <input type="text" id="pressure-input" class="puzzle-input" value="..." readonly>
+                </div>
+                <button id="btn-str" class="action-btn" style="display:none; color:red;">[FORCE]</button>
+                <button id="btn-manual-1" class="action-btn">SUBMIT VAL [.val()]</button>
+            </div>
+
+            <div id="mod-server" class="module locked">
+                <h3>CONNECTION_TEST_02</h3>
+                <p>Verify link integrity.</p>
+                <div class="puzzle-box" style="text-align:center;">
+                    <a href="PORT:UNSTABLE" class="net-link">LINK_A</a>
+                    <a href="PORT:SECURE_3" class="net-link">LINK_B</a>
+                </div>
+                <button id="btn-int" class="action-btn" style="display:none; color:cyan;">[HACK]</button>
+                <button id="btn-manual-2" class="action-btn">CHECK ATTR [.attr()]</button>
+            </div>
+
+            <div id="mod-bio" class="module locked">
+                <h3>BIOLOGY_SYNTAX</h3>
+                <div class="puzzle-box">
+                    <code id="bio-sample" style="display:block; font-size:0.7rem; color:#0f0; margin-bottom:10px;">
+                        &lt;dna&gt;<br>
+                        &nbsp;&nbsp;seq: A-T-G;<br>
+                        &nbsp;&nbsp;var: <span class="synctra">9</span>;<br>
+                        &lt;/dna&gt;
+                    </code>
+                    
+                    <input type="text" id="bio-input" class="puzzle-input" placeholder="ENTER VARIABLE VALUE">
+                </div>
+                <button id="btn-manual-3" class="action-btn">VERIFY SYNTAX</button>
+            </div>
+
+            <div id="mod-override" class="module">
+                <h3>ADMIN_ACCESS</h3>
+                <input type="text" id="override-pass" class="puzzle-input" placeholder="ACCESS CODE?">
+                <button id="btn-unlock-all" class="action-btn">OVERRIDE</button>
+            </div>
+
+        </div>
+
+        <div class="footer-bar">
+            <span>INPUT:</span>
+            <input type="text" id="final-input" placeholder="000" maxlength="3">
+            <button id="btn-submit" class="action-btn">FINISH</button>
+        </div>
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/chamber.js"></script>
+</body>
+</html>

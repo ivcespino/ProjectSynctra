@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project: Synctra // Enlistment</title>
+    
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="enlistment-mode">
+
+    <div class="terminal-container">
+        
+        <header class="terminal-header">
+            <h1>>> SYSTEM BOOT // SYNCTRA_OS</h1>
+            <p>status: awaiting_input...</p>
+        </header>
+
+        <div class="grid-layout">
+            
+            <div class="avatar-section">
+                <div class="avatar-frame">
+                    <svg id="icon-null_driver" class="class-icon glitch" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="25" stroke="#0f0" stroke-width="2" fill="none"/>
+                        <path d="M20 50 L10 50 M90 50 L80 50 M50 20 L50 10 M50 90 L50 80" stroke="#0f0" stroke-width="2"/>
+                        <rect x="35" y="35" width="30" height="30" fill="#0f0" opacity="0.2"/>
+                    </svg>
+
+                    <svg id="icon-titan_frame" class="class-icon glitch" viewBox="0 0 100 100" style="display:none;">
+                        <path d="M20 20 L80 20 L80 80 L20 80 Z" stroke="#0f0" stroke-width="3" fill="none"/>
+                        <rect x="10" y="30" width="10" height="40" fill="#0f0"/>
+                        <rect x="80" y="30" width="10" height="40" fill="#0f0"/>
+                        <circle cx="50" cy="50" r="15" fill="#0f0" opacity="0.5"/>
+                    </svg>
+
+                    <svg id="icon-nexus_core" class="class-icon glitch" viewBox="0 0 100 100" style="display:none;">
+                        <circle cx="50" cy="50" r="10" fill="#0f0"/>
+                        <circle cx="50" cy="50" r="35" stroke="#0f0" stroke-width="1" fill="none" stroke-dasharray="5,5"/>
+                        <line x1="50" y1="50" x2="50" y2="10" stroke="#0f0" stroke-width="2"/>
+                        <line x1="50" y1="50" x2="85" y2="75" stroke="#0f0" stroke-width="2"/>
+                        <line x1="50" y1="50" x2="15" y2="75" stroke="#0f0" stroke-width="2"/>
+                        <circle cx="50" cy="10" r="5" fill="#0f0"/>
+                        <circle cx="85" cy="75" r="5" fill="#0f0"/>
+                        <circle cx="15" cy="75" r="5" fill="#0f0"/>
+                    </svg>
+
+                    <svg id="icon-cipher_shade" class="class-icon glitch" viewBox="0 0 100 100" style="display:none;">
+                        <path d="M10 50 Q50 10 90 50 Q50 90 10 50 Z" stroke="#0f0" fill="none" stroke-width="2"/>
+                        <circle cx="50" cy="50" r="15" fill="#0f0"/>
+                        <rect x="0" y="0" width="100" height="100" fill="url(#scan-gradient)" opacity="0.1"/>
+                        <rect x="0" y="45" width="100" height="5" fill="#000" opacity="0.5"/> 
+                    </svg>
+                </div>
+                <p id="class-desc">class: standard</p>
+            </div>
+
+            <div class="form-section">
+                
+                <div class="input-group">
+                    <label>>> subject_name</label>
+                    <input type="text" id="subject-name" placeholder="enter_id..." autocomplete="off">
+                </div>
+
+                <div class="input-group">
+                    <label>>> select_shell_config</label>
+                    <select id="sync-class">
+                        <option value="null_driver">null_driver [custom_build]</option>
+                        <option value="titan_frame">titan_frame [heavy_assault]</option>
+                        <option value="nexus_core">nexus_core [logic_processor]</option>
+                        <option value="cipher_shade">cipher_shade [stealth_ops]</option>
+                    </select>
+                </div>
+
+                <div class="stats-box">
+                    <p>calibration_points: <span id="points-left">5</span></p>
+
+                    <label>strength [STR]</label>
+                    <input type="range" id="str-slider" min="0" max="10" value="0">
+                    <span id="str-val">0</span>
+
+                    <label>intelligence [INT]</label>
+                    <input type="range" id="int-slider" min="0" max="10" value="0">
+                    <span id="int-val">0</span>
+
+                    <label>stealth [STE]</label>
+                    <input type="range" id="ste-slider" min="0" max="10" value="0">
+                    <span id="ste-val">0</span>
+                    
+                    <p id="stat-warning" class="warning-text" style="display:none;">>> ERROR: CAPACITY EXCEEDED</p>
+                </div>
+
+                <button id="btn-enlist" class="btn-glow glitch">>> INITIALIZE_SYNC</button>
+                <div id="error-msg" class="warning-text"></div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/enlistment.js"></script>
+</body>
+</html>
