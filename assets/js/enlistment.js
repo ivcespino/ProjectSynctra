@@ -59,7 +59,7 @@ $(document).ready(function() {
 
         "TOD":  "AREN'T YOU ELATED TO DIE, TERRANCE?",
         "SAKAY":  "THE ELATION LAUGHS AT YOU, TERRANCE.",
-        "TERRANCE:  "AREN'T YOU ELATED TO DIE, TERRANCE?"
+        "TERRANCE":  "AREN'T YOU ELATED TO DIE, TERRANCE?"
         
     };
 
@@ -241,3 +241,4 @@ $(document).ready(function() {
 
 
 });
+
