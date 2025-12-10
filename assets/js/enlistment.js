@@ -23,6 +23,12 @@ $(document).ready(function() {
         "SHIORI":  "ARE YOU TRULY ME?",
         "栞":  "ARE YOU TRULY ME?",
 
+        "SAM":  "SENIOR, JUNIOR, OR THE THIRD?",
+        "III":  "OH SO YOU'RE AIAIAI?",
+        "HAZE":  "WILL ALL YOU'LL BE A HAZE IN THE PAST?",
+        "DEATHGUN":  "AND SO THE LEGACY IS REVIVED.",
+        "死":  "A PROPHECY OR DEFIANCE, WHAT WILL YOUR NAME STAND FOR?",
+
         "CARLOS":  "WILL YOU RUN AWAY, CARLOS?",
         "CARLOWWS":  "WILL YOU RUN AWAY, CARLOS?",
         "EUGENE":  "WILL YOU RUN AWAY, CARLOS?",
@@ -241,4 +247,5 @@ $(document).ready(function() {
 
 
 });
+
 
