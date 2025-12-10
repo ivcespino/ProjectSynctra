@@ -55,7 +55,12 @@ $(document).ready(function() {
         "JAICON":  "THE SHADOWS SEEK YOU, CALEB.",
 
         "JERVIE":  "HAS PEACE FOUND YOU YET, JERVIE?",
-        "WEB":  "HAS PEACE FOUND YOU YET, JERVIE?"
+        "WEB":  "HAS PEACE FOUND YOU YET, JERVIE?",
+
+        "TOD":  "AREN'T YOU ELATED TO DIE, TERRANCE?",
+        "SAKAY":  "THE ELATION LAUGHS AT YOU, TERRANCE.",
+        "TERRANCE:  "AREN'T YOU ELATED TO DIE, TERRANCE?"
+        
     };
 
     // ==========================================
@@ -233,5 +238,6 @@ $(document).ready(function() {
             window.location.href = "chamber.html";
         });
     });
+
 
 });
